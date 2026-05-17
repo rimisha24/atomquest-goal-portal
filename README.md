@@ -1,2 +1,12 @@
-# atomquest-goal-portal
-AtomQuest Goal Tracking Portal is a web-based platform that streamlines employee goal setting, approvals, quarterly progress tracking, and performance visibility. It enables employees to create goals, managers to review progress, and admins to monitor reports, audit logs, and completion rates through a centralized dashboard.
+AtomQuest Goal Tracking Portal was developed using Lovable AI platform.
+
+The downloaded file includes platform-generated project metadata (_root.tsk).
+
+Live Demo:https://goal-zenith-suite.lovable.app
+
+Core Features:
+
+* Employee goal creation
+* Manager approval workflow
+* Quarterly tracking
+* Admin reports dashboard
