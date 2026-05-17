@@ -10,3 +10,13 @@ Core Features:
 * Manager approval workflow
 * Quarterly tracking
 * Admin reports dashboard
+## Demo Credentials
+
+Employee Login:
+employee@demo.com
+
+Manager Login:
+manager@demo.com
+
+Admin Login:
+admin@demo.com
